@@ -765,6 +765,8 @@ The placeholder `{package}` can be used here; it will be replaced by the path to
 
 On Windows and macOS, the version of Python available inside `before-all` is whatever is available on the host machine. On Linux, a modern Python version is available on PATH.
 
+On macOS, installing a free-threaded Python build can replace the Python environment used by `before-all`. If you need `uv` for every wheel, install it independently of that environment (for example, with `astral-sh/setup-uv` on GitHub Actions) rather than running `pip install uv` in `before-all`.
+
 !!! note "Shell selection"
 
     Shell command options such as `before-all`, `before-build`,
